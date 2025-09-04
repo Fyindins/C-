@@ -64,10 +64,4 @@ C++ 聊天项目实战案例，涵盖grpc，并发线程，网络编程，qt开�
 
 [day29-好友认证和聊天](https://gitee.com/secondtonone1/llfcchat/blob/master/%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3/day29-%E5%A5%BD%E5%8F%8B%E8%AE%A4%E8%AF%81%E5%92%8C%E8%81%8A%E5%A4%A9%E9%80%9A%E4%BF%A1.md)
 
-#### 赞赏
-
-您的赞赏是我更新的动力，谢谢支持！
-
-![https://cdn.llfc.club/dashang.jpg](https://cdn.llfc.club/dashang.jpg)
-
 # C-
